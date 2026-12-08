@@ -6,9 +6,9 @@ The GitHub profile of Brayner Jaime.
 
 ## Links
 
-[Portfolio](https://yqx.dnx.mybluehost.me/portfolio/) · [Email](mailto:braynerssj26@gmail.com) · [WhatsApp](https://wa.me/573219253256) · [LinkedIn](https://www.linkedin.com/in/brayner-jaime/) · [GitLab](https://gitlab.com/braynerssj26) · [GitHub](https://github.com/caos-ssj/caos-ssj)
+[Portfolio](https://yqx.dnx.mybluehost.me/portfolio/) · [Email](mailto:braynerssj26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brayner-jaime/) · [GitLab](https://gitlab.com/braynerssj26) · [GitHub](https://github.com/caos-ssj/caos-ssj)
 
-I design and build AI automation systems, and I test them until I can say how far they can be trusted. My work covers the whole path: the workflow or agent, the rules that limit what it can do, the tests and evaluations that measure it, and the review step where a person decides.
+I design and build AI automation systems, and I test them until I can say how far they can b the workflow or agent, the rules that limit what it can do, the tests and evaluations that measure it, and the review step where a person decides.
 
 **How I work.** I measure a simple baseline before trusting an agent, set acceptance thresholds before running anything, send uncertain cases to human review, and keep a regression gate so nothing gets worse without notice.
 
