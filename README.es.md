@@ -6,7 +6,7 @@ Perfil de GitHub de Brayner Jaime.
 
 ## Links
 
-[Portfolio](https://yqx.dnx.mybluehost.me/portfolio/) · [Email](mailto:braynerssj26@gmail.com) · [WhatsApp](https://wa.me/573219253256) · [LinkedIn](https://www.linkedin.com/in/brayner-jaime/) · [GitLab](https://gitlab.com/braynerssj26) · [GitHub](https://github.com/caos-ssj/caos-ssj)
+[Portfolio](https://yqx.dnx.mybluehost.me/portfolio/) · [Email](mailto:braynerssj26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brayner-jaime/) · [GitLab](https://gitlab.com/braynerssj26) · [GitHub](https://github.com/caos-ssj/caos-ssj)
 
 ## Proyectos
 
