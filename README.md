@@ -6,7 +6,7 @@ The GitHub profile of Brayner Jaime.
 
 ## Links
 
-[Portfolio](https://yqx.dnx.mybluehost.me/portfolio/) · [Email](mailto:braynerssj26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brayner-jaime/) · [GitLab](https://gitlab.com/braynerssj26) · [GitHub](https://github.com/caos-ssj/caos-ssj)
+[Portfolio](https://braynerssj26.gitlab.io/portafolio-web/) · [Email](mailto:braynerssj26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/brayner-jaime/) · [GitLab](https://gitlab.com/braynerssj26) · [GitHub](https://github.com/caos-ssj/caos-ssj)
 
 I design and build AI automation systems, and I test them until I can say how far they can b the workflow or agent, the rules that limit what it can do, the tests and evaluations that measure it, and the review step where a person decides.
 
